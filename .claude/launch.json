@@ -1,1 +1,0 @@
-{"version":"0.0.1","configurations":[{"name":"2048-game","runtimeExecutable":"npx","runtimeArgs":["parcel","src/index.html"],"port":1235,"autoPort":true}]}
